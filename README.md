@@ -1,3 +1,9 @@
+# PROJE HAKKINDA 
+
+React useReducer kullanarak hesap makinesi uygulaması geliştirdim. Toplama, çıkarma, çarpma ve bölme işlemlerinin yanı sıra hafızaya sayı kaydetme, geri çağırma ve temizleme özelliklerini uyguladım.
+
+
+
 # Calculator
 
 Bu görevde yarım bırakılmış bir hesap makinesi uygulamasını tamamlaman isteniyor.
